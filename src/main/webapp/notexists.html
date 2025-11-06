@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Not Found</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* Page background + font */
+    body {
+      background: #fff8e1; /* match exists.html warm tone */
+      font-family: 'Poppins', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    /* Popup card */
+    .popup {
+      background: #ffffff;
+      max-width: 480px;
+      width: 100%;
+      padding: 36px 28px;
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(16, 24, 40, 0.08);
+      text-align: center;
+      animation: pop 0.45s cubic-bezier(.2,.8,.2,1);
+    }
+
+    .popup h2 {
+      color: #f57c00; /* orange like exists.html */
+      margin-bottom: 10px;
+      font-weight: 700;
+      font-size: 1.6rem;
+    }
+
+    .popup p {
+      color: #555;
+      margin-bottom: 20px;
+      line-height: 1.45;
+    }
+
+    .icon-wrap {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 14px auto;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(245,124,0,0.12), rgba(245,124,0,0.06));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: inset 0 -2px 6px rgba(245,124,0,0.06);
+    }
+
+    .icon-wrap svg {
+      width: 34px;
+      height: 34px;
+      fill: #f57c00;
+    }
+
+    .btn-custom {
+      border-radius: 22px;
+      padding: 10px 22px;
+      font-weight: 600;
+    }
+
+    @keyframes pop {
+      from { transform: scale(.94); opacity: 0; }
+      to   { transform: scale(1);    opacity: 1; }
+    }
+
+    @media (max-width: 480px) {
+      .popup { padding: 26px 18px; }
+      .popup h2 { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="popup" role="main" aria-labelledby="notfoundTitle">
+    <div class="icon-wrap" aria-hidden="true">
+      <!-- subtle magnifier + slash icon -->
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M10.5 3a7.5 7.5 0 105.29 12.79l4.7 4.7 1.41-1.41-4.7-4.7A7.5 7.5 0 0010.5 3zm0 2a5.5 5.5 0 110 11 5.5 5.5 0 010-11z"/>
+        <path d="M6.2 6.2l11.6 11.6" stroke="none"/>
+      </svg>
+    </div>
+
+    <h2 id="notfoundTitle">⚠️ Contact Not Found</h2>
+    <p>We couldn't find a contact with the ID you entered. Please check the ID and try again, or add a new contact.</p>
+
+    <div class="d-flex justify-content-center gap-2">
+      <a href="searchform.html" class="btn btn-outline-warning btn-custom">Search Again</a>
+      <a href="addform.html" class="btn btn-warning btn-custom">Add Contact</a>
+    </div>
+  </div>
+
+</body>
+</html>

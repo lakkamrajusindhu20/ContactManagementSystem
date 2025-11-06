@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Management System</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(135deg, #0f0f0f, #f1f8e9);
+      font-family: 'Poppins', sans-serif;
+      min-height: 100vh;
+    }
+    .navbar {
+      background-color: Pink;
+    }
+    .navbar-brand, .nav-link {
+      color: white !important;
+      font-weight: 500;
+    }
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 85vh;
+      color: #212121;
+    }
+    .hero h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: #007bff;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: #0bd3a1;
+      margin-bottom: 25px;
+    }
+    .btn-custom {
+      border-radius: 25px;
+      padding: 10px 25px;
+    }
+    @media(max-width:768px){
+      .hero h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="home.html">📇 Contact Manager</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="list.do">List Contacts</a></li>
+          <li class="nav-item"><a class="nav-link" href="addform.html">Add Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="searchform.html">Search</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Welcome to Your Contact Manager</h1>
+    <p>Manage, search, and organize all your contacts easily.</p>
+    <div>
+      <a href="list.do" class="btn btn-primary btn-custom m-2">View Contacts</a>
+      <a href="addform.html" class="btn btn-success btn-custom m-2">Add New Contact</a>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
